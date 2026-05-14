@@ -1,0 +1,15 @@
+Excel 
+# For data cleaning 
+Kaggle
+# To download the dataset
+ Powerbi
+# To create reports 
+Charts_used
+# Line_chart
+# Donut_chart
+# Decision_tree Charts
+# Stackked_bar_chart
+# Tree_chart
+# Slicer 
+New_measure for calculating total sum, total_veg and Total_nonveg
+

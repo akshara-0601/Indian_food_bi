@@ -1,0 +1,4 @@
+Header Row
+name, ingredients, diet, prep_time, cook_time, flavor_profile, course, statee, region, Total_vegetarian, Total_nonveg, Total _count.
+"Flavour" slicer ensures when you click in report, all dished appear correctly.
+"states" slicer ensures all state related dishes appear correctly.
